@@ -1,4 +1,3 @@
-
 [
     {
         "nombre": "Croquetas de Espinaca",
@@ -1071,5 +1070,93 @@
         "imagen": "",
         "categoria": "Menú Ejecutivo 📋",
         "id": "prod134"
+    },
+    {
+        "nombre": "Medialunas",
+        "descripcion": "De tarde.",
+        "precio": "7000",
+        "imagen": "",
+        "categoria": "Meriendas 🥐",
+        "id": "prod135"
+    },
+    {
+        "nombre": "Medialunas de Jamón y Queso",
+        "descripcion": "De tarde.",
+        "precio": "12000",
+        "imagen": "",
+        "categoria": "Meriendas 🥐",
+        "id": "prod136"
+    },
+    {
+        "nombre": "Tostado de Pan Árabe Jamón y Queso",
+        "descripcion": "De tarde.",
+        "precio": "16000",
+        "imagen": "",
+        "categoria": "Meriendas 🥐",
+        "id": "prod137"
+    },
+    {
+        "nombre": "Cuadrado de Pasta Frola",
+        "descripcion": "De tarde.",
+        "precio": "8000",
+        "imagen": "",
+        "categoria": "Meriendas 🥐",
+        "id": "prod138"
+    },
+    {
+        "nombre": "Cuadrado Brownie",
+        "descripcion": "De tarde.",
+        "precio": "14000",
+        "imagen": "",
+        "categoria": "Meriendas 🥐",
+        "id": "prod139"
+    },
+    {
+        "nombre": "Cuadrado de Manzana",
+        "descripcion": "De tarde.",
+        "precio": "14000",
+        "imagen": "",
+        "categoria": "Meriendas 🥐",
+        "id": "prod140"
+    },
+    {
+        "nombre": "Cuadrado de Batata",
+        "descripcion": "De tarde.",
+        "precio": "8000",
+        "imagen": "",
+        "categoria": "Meriendas 🥐",
+        "id": "prod141"
+    },
+    {
+        "nombre": "Yogurt con Granola y Frutas",
+        "descripcion": "De tarde.",
+        "precio": "15000",
+        "imagen": "",
+        "categoria": "Meriendas 🥐",
+        "id": "prod142"
+    },
+    {
+        "nombre": "Avocado Toast",
+        "descripcion": "De tarde.",
+        "precio": "15000",
+        "imagen": "",
+        "categoria": "Meriendas 🥐",
+        "id": "prod143"
+    },
+    {
+        "nombre": "Huevos Revueltos",
+        "descripcion": "De tarde.",
+        "precio": "15000",
+        "imagen": "",
+        "categoria": "Meriendas 🥐",
+        "id": "prod144"
+    },
+    {
+        "nombre": "Torre Brunch 1901",
+        "descripcion": "De tarde.",
+        "precio": "54000",
+        "imagen": "",
+        "categoria": "Meriendas 🥐",
+        "id": "prod145"
     }
 ]
