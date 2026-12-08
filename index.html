@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cargando menú...</title>
+    <title>1901 - El Bodegón de River</title>
+    <link rel="icon" type="image/jpeg" href="logox.jpg">
 
     <!-- Google Fonts -->
     <link
@@ -224,53 +225,28 @@
             z-index: 1;
         }
 
-        .hero-emblem {
+        .hero-logo-wrap {
             position: relative;
             z-index: 2;
-            background: #ffffff;
-            border: 2px solid #111111;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            overflow: hidden;
+            background: #23282d;
+            border: 3px solid #111111;
             outline: 4px solid #ffffff;
-            border-radius: 20px;
-            padding: 16px 36px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
             display: flex;
-            flex-direction: column;
             align-items: center;
-            gap: 2px;
+            justify-content: center;
         }
 
-        .hero-neighborhood {
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: var(--muted-gray);
-        }
-
-        .hero-year {
-            font-family: 'Playfair Display', serif;
-            font-size: 46px;
-            font-weight: 700;
-            line-height: 1;
-            color: var(--secondary-color);
-            letter-spacing: 2px;
-        }
-
-        .hero-subtitle {
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 2.5px;
-            text-transform: uppercase;
-            color: var(--primary-color);
-            margin-top: 2px;
-        }
-
-        .hero-tagline {
-            font-family: 'Playfair Display', serif;
-            font-style: italic;
-            font-size: 13px;
-            color: var(--muted-gray);
-            margin-top: 4px;
+        .hero-logo {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform: scale(1.12);
+            display: block;
         }
 
         @media (max-width: 768px) {
@@ -279,12 +255,9 @@
                 padding: 18px 12px;
             }
 
-            .hero-emblem {
-                padding: 14px 28px;
-            }
-
-            .hero-year {
-                font-size: 38px;
+            .hero-logo-wrap {
+                width: 155px;
+                height: 155px;
             }
         }
 
@@ -294,12 +267,9 @@
                 padding: 14px 10px;
             }
 
-            .hero-emblem {
-                padding: 12px 22px;
-            }
-
-            .hero-year {
-                font-size: 34px;
+            .hero-logo-wrap {
+                width: 135px;
+                height: 135px;
             }
         }
 
@@ -1212,11 +1182,8 @@
 
     <!-- HEADER HERO -->
     <header>
-        <div class="hero-emblem">
-            <span class="hero-neighborhood">Nuñez</span>
-            <span class="hero-year">1901</span>
-            <span class="hero-subtitle">El Bodegón de River</span>
-            <span class="hero-tagline">El sabor del orgullo riverplatense</span>
+        <div class="hero-logo-wrap">
+            <img src="logox.jpg" alt="1901 - El Bodegón de River" class="hero-logo">
         </div>
     </header>
 
@@ -1298,7 +1265,7 @@
                 img.dataset.tryStep = (step + 1).toString();
                 img.src = `img/${nextFolder}/${fileName}`;
             } else {
-                img.src = "img/logox.jpg";
+                img.src = "https://via.placeholder.com/400x300?text=Sin+Imagen";
                 img.onerror = null;
             }
         };
