@@ -1070,5 +1070,93 @@
         "imagen": "",
         "categoria": "Executive Menu 📋",
         "id": "prod134"
+    },
+    {
+        "nombre": "Croissants (Medialunas)",
+        "descripcion": "Afternoon menu.",
+        "precio": "7000",
+        "imagen": "",
+        "categoria": "Afternoon Tea & Brunch 🥐",
+        "id": "prod135"
+    },
+    {
+        "nombre": "Ham & Cheese Croissants",
+        "descripcion": "Afternoon menu.",
+        "precio": "12000",
+        "imagen": "",
+        "categoria": "Afternoon Tea & Brunch 🥐",
+        "id": "prod136"
+    },
+    {
+        "nombre": "Toasted Flatbread with Ham & Cheese",
+        "descripcion": "Afternoon menu.",
+        "precio": "16000",
+        "imagen": "",
+        "categoria": "Afternoon Tea & Brunch 🥐",
+        "id": "prod137"
+    },
+    {
+        "nombre": "Pasta Frola Square (Quince Tart)",
+        "descripcion": "Afternoon menu.",
+        "precio": "8000",
+        "imagen": "",
+        "categoria": "Afternoon Tea & Brunch 🥐",
+        "id": "prod138"
+    },
+    {
+        "nombre": "Brownie Square",
+        "descripcion": "Afternoon menu.",
+        "precio": "14000",
+        "imagen": "",
+        "categoria": "Afternoon Tea & Brunch 🥐",
+        "id": "prod139"
+    },
+    {
+        "nombre": "Apple Cake Square",
+        "descripcion": "Afternoon menu.",
+        "precio": "14000",
+        "imagen": "",
+        "categoria": "Afternoon Tea & Brunch 🥐",
+        "id": "prod140"
+    },
+    {
+        "nombre": "Sweet Potato Tart Square",
+        "descripcion": "Afternoon menu.",
+        "precio": "8000",
+        "imagen": "",
+        "categoria": "Afternoon Tea & Brunch 🥐",
+        "id": "prod141"
+    },
+    {
+        "nombre": "Yogurt with Granola & Fruit",
+        "descripcion": "Afternoon menu.",
+        "precio": "15000",
+        "imagen": "",
+        "categoria": "Afternoon Tea & Brunch 🥐",
+        "id": "prod142"
+    },
+    {
+        "nombre": "Avocado Toast",
+        "descripcion": "Afternoon menu.",
+        "precio": "15000",
+        "imagen": "",
+        "categoria": "Afternoon Tea & Brunch 🥐",
+        "id": "prod143"
+    },
+    {
+        "nombre": "Scrambled Eggs",
+        "descripcion": "Afternoon menu.",
+        "precio": "15000",
+        "imagen": "",
+        "categoria": "Afternoon Tea & Brunch 🥐",
+        "id": "prod144"
+    },
+    {
+        "nombre": "Brunch Tower 1901",
+        "descripcion": "Afternoon menu.",
+        "precio": "54000",
+        "imagen": "",
+        "categoria": "Afternoon Tea & Brunch 🥐",
+        "id": "prod145"
     }
 ]
