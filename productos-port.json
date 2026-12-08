@@ -424,652 +424,12 @@
         "id": "prod53"
     },
     {
-        "nombre": "Stella Artois",
-        "descripcion": "Long Neck 300ml.",
-        "precio": "8500",
-        "imagen": "",
-        "categoria": "Cervejas 🍺",
-        "id": "prod54"
-    },
-    {
-        "nombre": "Stella Artois",
-        "descripcion": "Chopp 300ml.",
-        "precio": "8000",
-        "imagen": "",
-        "categoria": "Cervejas 🍺",
-        "id": "prod55"
-    },
-    {
-        "nombre": "Patagonia Amber / IPA",
-        "descripcion": "Chopp 300ml.",
-        "precio": "9500",
-        "imagen": "",
-        "categoria": "Cervejas 🍺",
-        "id": "prod56"
-    },
-    {
-        "nombre": "Corona",
-        "descripcion": "Long Neck 300ml.",
-        "precio": "9500",
-        "imagen": "",
-        "categoria": "Cervejas 🍺",
-        "id": "prod57"
-    },
-    {
-        "nombre": "Quilmes Clásica",
-        "descripcion": "Long Neck 300ml.",
-        "precio": "7500",
-        "imagen": "",
-        "categoria": "Cervejas 🍺",
-        "id": "prod58"
-    },
-    {
-        "nombre": "Quilmes Clásica",
-        "descripcion": "Chopp 300ml.",
-        "precio": "7500",
-        "imagen": "",
-        "categoria": "Cervejas 🍺",
-        "id": "prod59"
-    },
-    {
-        "nombre": "Mojito",
-        "descripcion": "Rum, hortelã, xarope simples, suco de limão e água com gás.",
-        "precio": "11500",
-        "imagen": "",
-        "categoria": "Drinks 🍸",
-        "id": "prod60"
-    },
-    {
-        "nombre": "Cynar Julep",
-        "descripcion": "Cynar, hortelã, xarope simples, suco de toranja e água com gás.",
-        "precio": "9500",
-        "imagen": "",
-        "categoria": "Drinks 🍸",
-        "id": "prod61"
-    },
-    {
-        "nombre": "Negroni",
-        "descripcion": "Campari, gin e Carpano Rosso.",
-        "precio": "11500",
-        "imagen": "",
-        "categoria": "Drinks 🍸",
-        "id": "prod62"
-    },
-    {
-        "nombre": "Vermute com Toranja",
-        "descripcion": "Carpano Rosso, suco de toranja e água com gás.",
-        "precio": "9500",
-        "imagen": "",
-        "categoria": "Drinks 🍸",
-        "id": "prod63"
-    },
-    {
-        "nombre": "Caipiroska",
-        "descripcion": "Vodka Sernova, suco de limão e xarope simples.",
-        "precio": "11500",
-        "imagen": "",
-        "categoria": "Drinks 🍸",
-        "id": "prod64"
-    },
-    {
-        "nombre": "Caipirinha",
-        "descripcion": "Cachaça, suco de limão e xarope simples.",
-        "precio": "11500",
-        "imagen": "",
-        "categoria": "Drinks 🍸",
-        "id": "prod65"
-    },
-    {
-        "nombre": "Old Fashioned",
-        "descripcion": "Jim Beam, bitter Angostura e xarope simples.",
-        "precio": "12500",
-        "imagen": "",
-        "categoria": "Drinks 🍸",
-        "id": "prod66"
-    },
-    {
-        "nombre": "Campari Orange",
-        "descripcion": "Campari e suco de laranja.",
-        "precio": "11500",
-        "imagen": "",
-        "categoria": "Drinks 🍸",
-        "id": "prod67"
-    },
-    {
-        "nombre": "Gin Tônica",
-        "descripcion": "Spiritu Blu e água tônica.",
-        "precio": "13000",
-        "imagen": "",
-        "categoria": "Drinks 🍸",
-        "id": "prod68"
-    },
-    {
-        "nombre": "Margarita",
-        "descripcion": "Tequila Volcán de Mi Tierra, Cointreau, suco de limão e xarope simples.",
-        "precio": "19000",
-        "imagen": "",
-        "categoria": "Drinks 🍸",
-        "id": "prod69"
-    },
-    {
-        "nombre": "Fernet com Coca",
-        "descripcion": "Fernet Branca e Coca-Cola.",
-        "precio": "11500",
-        "imagen": "",
-        "categoria": "Drinks 🍸",
-        "id": "prod70"
-    },
-    {
-        "nombre": "Dry Martini",
-        "descripcion": "",
-        "precio": "13000",
-        "imagen": "",
-        "categoria": "Drinks 🍸",
-        "id": "prod71"
-    },
-    {
-        "nombre": "Aperol Spritz",
-        "descripcion": "",
-        "precio": "13000",
-        "imagen": "",
-        "categoria": "Drinks 🍸",
-        "id": "prod72"
-    },
-    {
-        "nombre": "Havana 7 Anos",
-        "descripcion": "",
-        "precio": "13500",
-        "imagen": "",
-        "categoria": "Rum 🥃",
-        "id": "prod73"
-    },
-    {
-        "nombre": "Havana 3 Anos",
-        "descripcion": "",
-        "precio": "13000",
-        "imagen": "",
-        "categoria": "Rum 🥃",
-        "id": "prod74"
-    },
-    {
-        "nombre": "Santa Teresa Añejo",
-        "descripcion": "",
-        "precio": "14000",
-        "imagen": "",
-        "categoria": "Rum 🥃",
-        "id": "prod75"
-    },
-    {
-        "nombre": "José Cuervo",
-        "descripcion": "",
-        "precio": "10000",
-        "imagen": "",
-        "categoria": "Tequila 🥃",
-        "id": "prod76"
-    },
-    {
-        "nombre": "Volcán de Mi Tierra Blanco",
-        "descripcion": "",
-        "precio": "16000",
-        "imagen": "",
-        "categoria": "Tequila 🥃",
-        "id": "prod77"
-    },
-    {
-        "nombre": "Sernova",
-        "descripcion": "",
-        "precio": "8000",
-        "imagen": "",
-        "categoria": "Vodka 🍸",
-        "id": "prod78"
-    },
-    {
-        "nombre": "Absolut",
-        "descripcion": "",
-        "precio": "12000",
-        "imagen": "",
-        "categoria": "Vodka 🍸",
-        "id": "prod79"
-    },
-    {
-        "nombre": "Belvedere",
-        "descripcion": "",
-        "precio": "19000",
-        "imagen": "",
-        "categoria": "Vodka 🍸",
-        "id": "prod80"
-    },
-    {
-        "nombre": "Grey Goose",
-        "descripcion": "",
-        "precio": "23000",
-        "imagen": "",
-        "categoria": "Vodka 🍸",
-        "id": "prod81"
-    },
-    {
-        "nombre": "Hendricks",
-        "descripcion": "",
-        "precio": "16000",
-        "imagen": "",
-        "categoria": "Gin 🍸",
-        "id": "prod82"
-    },
-    {
-        "nombre": "Spiritu Blu",
-        "descripcion": "",
-        "precio": "13000",
-        "imagen": "",
-        "categoria": "Gin 🍸",
-        "id": "prod83"
-    },
-    {
-        "nombre": "Beefeater",
-        "descripcion": "",
-        "precio": "12000",
-        "imagen": "",
-        "categoria": "Gin 🍸",
-        "id": "prod84"
-    },
-    {
-        "nombre": "Bombay",
-        "descripcion": "",
-        "precio": "12000",
-        "imagen": "",
-        "categoria": "Gin 🍸",
-        "id": "prod85"
-    },
-    {
-        "nombre": "Black Label",
-        "descripcion": "Escocês Johnnie Walker",
-        "precio": "14000",
-        "imagen": "",
-        "categoria": "Whisky 🥃",
-        "id": "prod86"
-    },
-    {
-        "nombre": "Macallan 12",
-        "descripcion": "Escocês",
-        "precio": "46000",
-        "imagen": "",
-        "categoria": "Whisky 🥃",
-        "id": "prod87"
-    },
-    {
-        "nombre": "Macallan 15",
-        "descripcion": "Escocês",
-        "precio": "98000",
-        "imagen": "",
-        "categoria": "Whisky 🥃",
-        "id": "prod88"
-    },
-    {
-        "nombre": "Macallan 18",
-        "descripcion": "Escocês",
-        "precio": "156000",
-        "imagen": "",
-        "categoria": "Whisky 🥃",
-        "id": "prod89"
-    },
-    {
-        "nombre": "Chivas Regal 12",
-        "descripcion": "Escocês",
-        "precio": "14000",
-        "imagen": "",
-        "categoria": "Whisky 🥃",
-        "id": "prod90"
-    },
-    {
-        "nombre": "Chivas Mizunara",
-        "descripcion": "Escocês",
-        "precio": "18000",
-        "imagen": "",
-        "categoria": "Whisky 🥃",
-        "id": "prod91"
-    },
-    {
-        "nombre": "Chivas Regal 18",
-        "descripcion": "Escocês",
-        "precio": "34000",
-        "imagen": "",
-        "categoria": "Whisky 🥃",
-        "id": "prod92"
-    },
-    {
-        "nombre": "Glenmorangie The Original 10YO",
-        "descripcion": "Escocês",
-        "precio": "14000",
-        "imagen": "",
-        "categoria": "Whisky 🥃",
-        "id": "prod93"
-    },
-    {
-        "nombre": "Jack Daniels",
-        "descripcion": "Americano",
-        "precio": "14000",
-        "imagen": "",
-        "categoria": "Whisky 🥃",
-        "id": "prod94"
-    },
-    {
-        "nombre": "Hennessy",
-        "descripcion": "",
-        "precio": "16000",
-        "imagen": "",
-        "categoria": "Conhaque 🥃",
-        "id": "prod95"
-    },
-    {
-        "nombre": "Baileys",
-        "descripcion": "",
-        "precio": "11000",
-        "imagen": "",
-        "categoria": "Licores 🥃",
-        "id": "prod96"
-    },
-    {
-        "nombre": "Jägermeister",
-        "descripcion": "",
-        "precio": "11000",
-        "imagen": "",
-        "categoria": "Licores 🥃",
-        "id": "prod97"
-    },
-    {
-        "nombre": "Strega Limoncello",
-        "descripcion": "",
-        "precio": "12000",
-        "imagen": "",
-        "categoria": "Licores 🥃",
-        "id": "prod98"
-    },
-    {
-        "nombre": "Antica Formula",
-        "descripcion": "",
-        "precio": "16000",
-        "imagen": "",
-        "categoria": "Licores 🥃",
-        "id": "prod99"
-    },
-    {
-        "nombre": "Baron B Extra Brut",
-        "descripcion": "",
-        "precio": "77000",
-        "imagen": "",
-        "categoria": "Espumantes 🥂",
-        "id": "prod100"
-    },
-    {
-        "nombre": "Chandon Extra Brut",
-        "descripcion": "Taça: $9.000",
-        "precio": "36300",
-        "imagen": "",
-        "categoria": "Espumantes 🥂",
-        "id": "prod101"
-    },
-    {
-        "nombre": "Chandon Brut Nature",
-        "descripcion": "",
-        "precio": "39000",
-        "imagen": "",
-        "categoria": "Espumantes 🥂",
-        "id": "prod102"
-    },
-    {
-        "nombre": "Chandon Apéritif",
-        "descripcion": "",
-        "precio": "36300",
-        "imagen": "",
-        "categoria": "Espumantes 🥂",
-        "id": "prod103"
-    },
-    {
-        "nombre": "Veuve Clicquot Yellow Label Brut",
-        "descripcion": "",
-        "precio": "415000",
-        "imagen": "",
-        "categoria": "Espumantes 🥂",
-        "id": "prod104"
-    },
-    {
-        "nombre": "Moët & Chandon Brut Impérial",
-        "descripcion": "",
-        "precio": "439000",
-        "imagen": "",
-        "categoria": "Espumantes 🥂",
-        "id": "prod105"
-    },
-    {
-        "nombre": "La Linda",
-        "descripcion": "",
-        "precio": "35200",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Médios 🍷",
-        "id": "prod106"
-    },
-    {
-        "nombre": "Luigi Bosca",
-        "descripcion": "Malbec",
-        "precio": "65500",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Médios 🍷",
-        "id": "prod107"
-    },
-    {
-        "nombre": "Luigi Bosca De Sangre",
-        "descripcion": "Cabernet Franc",
-        "precio": "103000",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Médios 🍷",
-        "id": "prod108"
-    },
-    {
-        "nombre": "Luigi Bosca De Sangre",
-        "descripcion": "Malbec",
-        "precio": "82000",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Médios 🍷",
-        "id": "prod109"
-    },
-    {
-        "nombre": "Nicasia Red Blend",
-        "descripcion": "Malbec / Cabernet Franc",
-        "precio": "32500",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Médios 🍷",
-        "id": "prod110"
-    },
-    {
-        "nombre": "Saint Felicien",
-        "descripcion": "Malbec | Taça: $14.000",
-        "precio": "43500",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Médios 🍷",
-        "id": "prod111"
-    },
-    {
-        "nombre": "DV Catena Cabernet",
-        "descripcion": "Malbec",
-        "precio": "46200",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Médios 🍷",
-        "id": "prod112"
-    },
-    {
-        "nombre": "DV Catena",
-        "descripcion": "Malbec",
-        "precio": "63800",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Médios 🍷",
-        "id": "prod113"
-    },
-    {
-        "nombre": "Angélica Malbec Alta",
-        "descripcion": "Malbec",
-        "precio": "82500",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Médios 🍷",
-        "id": "prod114"
-    },
-    {
-        "nombre": "Terrazas de los Andes",
-        "descripcion": "Origen Los Chacayes",
-        "precio": "49500",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Médios 🍷",
-        "id": "prod115"
-    },
-    {
-        "nombre": "Terrazas de los Andes",
-        "descripcion": "Reserva Malbec",
-        "precio": "40000",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Médios 🍷",
-        "id": "prod116"
-    },
-    {
-        "nombre": "Altos del Plata",
-        "descripcion": "Malbec",
-        "precio": "23000",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Médios 🍷",
-        "id": "prod117"
-    },
-    {
-        "nombre": "Fabre Montmayou Reserva",
-        "descripcion": "Malbec / Cabernet Franc",
-        "precio": "39100",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Médios 🍷",
-        "id": "prod118"
-    },
-    {
-        "nombre": "Mil Demonios Assemblage",
-        "descripcion": "Malbec / Cabernet Franc",
-        "precio": "39000",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Médios 🍷",
-        "id": "prod119"
-    },
-    {
-        "nombre": "Mil Demonios",
-        "descripcion": "Malbec",
-        "precio": "39000",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Médios 🍷",
-        "id": "prod120"
-    },
-    {
-        "nombre": "Luigi Bosca",
-        "descripcion": "Pinot Noir",
-        "precio": "65500",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Leves 🍷",
-        "id": "prod121"
-    },
-    {
-        "nombre": "La Posta",
-        "descripcion": "Pinot Noir | Taça: $12.000",
-        "precio": "32700",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Leves 🍷",
-        "id": "prod122"
-    },
-    {
-        "nombre": "Lucas Syrah Double Select",
-        "descripcion": "",
-        "precio": "71500",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Leves 🍷",
-        "id": "prod123"
-    },
-    {
-        "nombre": "Terrazas de los Andes Reserva",
-        "descripcion": "Pinot Noir",
-        "precio": "39000",
-        "imagen": "",
-        "categoria": "Vinhos - Tintos Leves 🍷",
-        "id": "prod124"
-    },
-    {
-        "nombre": "La Linda",
-        "descripcion": "Rosé",
-        "precio": "35200",
-        "imagen": "",
-        "categoria": "Vinhos - Rosés 🍷",
-        "id": "prod125"
-    },
-    {
-        "nombre": "La Posta",
-        "descripcion": "Rosé",
-        "precio": "32700",
-        "imagen": "",
-        "categoria": "Vinhos - Rosés 🍷",
-        "id": "prod126"
-    },
-    {
-        "nombre": "Terrazas de los Andes",
-        "descripcion": "Malbec-Rosé | Taça: $12.000",
-        "precio": "39900",
-        "imagen": "",
-        "categoria": "Vinhos - Rosés 🍷",
-        "id": "prod127"
-    },
-    {
-        "nombre": "Luigi Bosca",
-        "descripcion": "Chardonnay",
-        "precio": "65600",
-        "imagen": "",
-        "categoria": "Vinhos - Brancos 🍷",
-        "id": "prod128"
-    },
-    {
-        "nombre": "Nicasia",
-        "descripcion": "Blanc De Blancs",
-        "precio": "32500",
-        "imagen": "",
-        "categoria": "Vinhos - Brancos 🍷",
-        "id": "prod129"
-    },
-    {
-        "nombre": "Saint Felicien",
-        "descripcion": "Chardonnay | Taça: $14.000",
-        "precio": "43500",
-        "imagen": "",
-        "categoria": "Vinhos - Brancos 🍷",
-        "id": "prod130"
-    },
-    {
-        "nombre": "Terrazas de los Andes Reserva",
-        "descripcion": "Chardonnay",
-        "precio": "39300",
-        "imagen": "",
-        "categoria": "Vinhos - Brancos 🍷",
-        "id": "prod131"
-    },
-    {
-        "nombre": "Altos del Plata",
-        "descripcion": "Chardonnay",
-        "precio": "21300",
-        "imagen": "",
-        "categoria": "Vinhos - Brancos 🍷",
-        "id": "prod132"
-    },
-    {
-        "nombre": "Blonde Sparkling Chardonnay",
-        "descripcion": "0% Álcool",
-        "precio": "35200",
-        "imagen": "",
-        "categoria": "Vinhos - Brancos 🍷",
-        "id": "prod133"
-    },
-    {
         "nombre": "Menu Executivo",
         "descripcion": "Entrada: Croquetes de Espinafre (Com aioli e limão, 2 unidades) / Empanada Suflê (De ossobuco braseado, 1 unidade) / Empanada de Humita / Mini Salada Caesar de Frango | Principal: Paillard de Frango ao Limão (Com chips de batata e salada fresca) / Ojo de Bife a Cavalo [Extra $10.000] (250g. Com bacon assado, pimentão assado; acompanhado de batatas fritas com ovos fritos) / Nhoque Suflê (Com ensopado de filé mignon) / Churrasquinho de Copa-Lombo Laqueado (Com batatas fritas temperadas e mix de ervas) | Sobremesa ou Café: Pudim Caseiro / Pudim de Pão | Bebida: 1 Água ou Refrigerante",
         "precio": "39000",
         "imagen": "",
         "categoria": "Menu Executivo 📋",
-        "id": "prod134"
+        "id": "prod54"
     },
     {
         "nombre": "Medialunas (Croissants)",
@@ -1077,7 +437,7 @@
         "precio": "7000",
         "imagen": "",
         "categoria": "Lanches & Café da Tarde 🥐",
-        "id": "prod135"
+        "id": "prod55"
     },
     {
         "nombre": "Medialunas de Presunto e Queijo",
@@ -1085,7 +445,7 @@
         "precio": "12000",
         "imagen": "",
         "categoria": "Lanches & Café da Tarde 🥐",
-        "id": "prod136"
+        "id": "prod56"
     },
     {
         "nombre": "Tostado de Pão Árabe com Presunto e Queijo",
@@ -1093,7 +453,7 @@
         "precio": "16000",
         "imagen": "",
         "categoria": "Lanches & Café da Tarde 🥐",
-        "id": "prod137"
+        "id": "prod57"
     },
     {
         "nombre": "Quadrado de Pasta Frola (Goiabada/Marmelo)",
@@ -1101,7 +461,7 @@
         "precio": "8000",
         "imagen": "",
         "categoria": "Lanches & Café da Tarde 🥐",
-        "id": "prod138"
+        "id": "prod58"
     },
     {
         "nombre": "Quadrado de Brownie",
@@ -1109,7 +469,7 @@
         "precio": "14000",
         "imagen": "",
         "categoria": "Lanches & Café da Tarde 🥐",
-        "id": "prod139"
+        "id": "prod59"
     },
     {
         "nombre": "Quadrado de Maçã",
@@ -1117,7 +477,7 @@
         "precio": "14000",
         "imagen": "",
         "categoria": "Lanches & Café da Tarde 🥐",
-        "id": "prod140"
+        "id": "prod60"
     },
     {
         "nombre": "Quadrado de Batata-Doce",
@@ -1125,7 +485,7 @@
         "precio": "8000",
         "imagen": "",
         "categoria": "Lanches & Café da Tarde 🥐",
-        "id": "prod141"
+        "id": "prod61"
     },
     {
         "nombre": "Iogurte com Granola e Frutas",
@@ -1133,7 +493,7 @@
         "precio": "15000",
         "imagen": "",
         "categoria": "Lanches & Café da Tarde 🥐",
-        "id": "prod142"
+        "id": "prod62"
     },
     {
         "nombre": "Avocado Toast",
@@ -1141,7 +501,7 @@
         "precio": "15000",
         "imagen": "",
         "categoria": "Lanches & Café da Tarde 🥐",
-        "id": "prod143"
+        "id": "prod63"
     },
     {
         "nombre": "Ovos Mexidos",
@@ -1149,7 +509,7 @@
         "precio": "15000",
         "imagen": "",
         "categoria": "Lanches & Café da Tarde 🥐",
-        "id": "prod144"
+        "id": "prod64"
     },
     {
         "nombre": "Torre Brunch 1901",
@@ -1157,6 +517,6 @@
         "precio": "54000",
         "imagen": "",
         "categoria": "Lanches & Café da Tarde 🥐",
-        "id": "prod145"
+        "id": "prod65"
     }
 ]
