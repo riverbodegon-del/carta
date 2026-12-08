@@ -1070,6 +1070,93 @@
         "imagen": "",
         "categoria": "Menu Executivo 📋",
         "id": "prod134"
+    },
+    {
+        "nombre": "Medialunas (Croissants)",
+        "descripcion": "Café da tarde.",
+        "precio": "7000",
+        "imagen": "",
+        "categoria": "Lanches & Café da Tarde 🥐",
+        "id": "prod135"
+    },
+    {
+        "nombre": "Medialunas de Presunto e Queijo",
+        "descripcion": "Café da tarde.",
+        "precio": "12000",
+        "imagen": "",
+        "categoria": "Lanches & Café da Tarde 🥐",
+        "id": "prod136"
+    },
+    {
+        "nombre": "Tostado de Pão Árabe com Presunto e Queijo",
+        "descripcion": "Café da tarde.",
+        "precio": "16000",
+        "imagen": "",
+        "categoria": "Lanches & Café da Tarde 🥐",
+        "id": "prod137"
+    },
+    {
+        "nombre": "Quadrado de Pasta Frola (Goiabada/Marmelo)",
+        "descripcion": "Café da tarde.",
+        "precio": "8000",
+        "imagen": "",
+        "categoria": "Lanches & Café da Tarde 🥐",
+        "id": "prod138"
+    },
+    {
+        "nombre": "Quadrado de Brownie",
+        "descripcion": "Café da tarde.",
+        "precio": "14000",
+        "imagen": "",
+        "categoria": "Lanches & Café da Tarde 🥐",
+        "id": "prod139"
+    },
+    {
+        "nombre": "Quadrado de Maçã",
+        "descripcion": "Café da tarde.",
+        "precio": "14000",
+        "imagen": "",
+        "categoria": "Lanches & Café da Tarde 🥐",
+        "id": "prod140"
+    },
+    {
+        "nombre": "Quadrado de Batata-Doce",
+        "descripcion": "Café da tarde.",
+        "precio": "8000",
+        "imagen": "",
+        "categoria": "Lanches & Café da Tarde 🥐",
+        "id": "prod141"
+    },
+    {
+        "nombre": "Iogurte com Granola e Frutas",
+        "descripcion": "Café da tarde.",
+        "precio": "15000",
+        "imagen": "",
+        "categoria": "Lanches & Café da Tarde 🥐",
+        "id": "prod142"
+    },
+    {
+        "nombre": "Avocado Toast",
+        "descripcion": "Café da tarde.",
+        "precio": "15000",
+        "imagen": "",
+        "categoria": "Lanches & Café da Tarde 🥐",
+        "id": "prod143"
+    },
+    {
+        "nombre": "Ovos Mexidos",
+        "descripcion": "Café da tarde.",
+        "precio": "15000",
+        "imagen": "",
+        "categoria": "Lanches & Café da Tarde 🥐",
+        "id": "prod144"
+    },
+    {
+        "nombre": "Torre Brunch 1901",
+        "descripcion": "Café da tarde.",
+        "precio": "54000",
+        "imagen": "",
+        "categoria": "Lanches & Café da Tarde 🥐",
+        "id": "prod145"
     }
 ]
-
