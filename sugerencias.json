@@ -1,1 +1,33 @@
 
+{
+  "config": {
+    "nombreLocal": "1901 - El Bodegón de River",
+    "promo": "El sabor del orgullo riverplatense.",
+    "menu": "Menú Ejecutivo ($39.000): Entrada + Principal + Postre o Café + 1 Agua o Gaseosa.",
+    "extra": "Seguinos en Instagram @bodegón1901."
+  },
+  "es": [
+    "Bienvenidos a 1901 - El Bodegón de River: el sabor del orgullo riverplatense",
+    "Probá nuestras entradas para compartir: Rabas \"La Máquina\", Burratina Riverplatense y Tortilla 1901",
+    "Clásicos del bodegón: Milanesa Napolitana de bife de chorizo, Ojo de Bife a Caballo y Raviolis Millonarios",
+    "Menú Ejecutivo a $39.000: Entrada + Principal + Postre o Café + 1 Agua o Gaseosa",
+    "Consultá nuestra Carta de Vinos, Espumantes y Cocktails de autor",
+    "Para el cierre dulce: Flan Casero, Volcán de Chocolate o nuestro postre Tango"
+  ],
+  "en": [
+    "Welcome to 1901 - El Bodegón de River: the taste of River Plate pride",
+    "Try our starters to share: \"La Máquina\" Calamari, Riverplatense Burratina and Tortilla 1901",
+    "Bodegón classics: Sirloin Milanesa Napolitana, Ribeye Steak a Caballo and Millonarios Ravioli",
+    "Executive Lunch Menu for $39.000: Starter + Main + Dessert or Coffee + 1 Water or Soft Drink",
+    "Explore our Wine List, Sparkling Wines and Signature Cocktails",
+    "For a sweet finish: Homemade Flan, Chocolate Lava Cake or our Tango dessert"
+  ],
+  "pt": [
+    "Bem-vindos ao 1901 - El Bodegón de River: o sabor do orgulho riverplatense",
+    "Experimente nossas entradas para compartilhar: Lulas \"La Máquina\", Burratina Riverplatense e Tortilla 1901",
+    "Clássicos do bodegón: Milanesa Napolitana de bife de chorizo, Ojo de Bife a Cavalo e Ravióli Millonarios",
+    "Menu Executivo por $39.000: Entrada + Prato Principal + Sobremesa ou Café + 1 Água ou Refrigerante",
+    "Confira nossa Carta de Vinhos, Espumantes e Drinks",
+    "Para fechar com chave de ouro: Pudim Caseiro, Petit Gâteau de Chocolate ou nossa sobremesa Tango"
+  ]
+}
