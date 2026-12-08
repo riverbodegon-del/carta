@@ -483,9 +483,9 @@
         /* Botón de vinos en el carrusel de categorías */
         #category-buttons .cat-wine-btn {
             flex: 0 0 auto;
-            background: linear-gradient(135deg, #4a1525 0%, #6b1d34 100%);
-            color: #fcefe3;
-            border: 1px solid rgba(212, 175, 55, 0.5);
+            background: linear-gradient(135deg, #111111 0%, #262626 100%);
+            color: #ffffff;
+            border: 1px solid var(--secondary-color);
             border-radius: 20px;
             padding: 8px 20px;
             font-family: 'Outfit', sans-serif;
@@ -498,14 +498,14 @@
             gap: 6px;
             white-space: nowrap;
             transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
-            box-shadow: 0 4px 12px rgba(74, 21, 37, 0.25);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
         }
 
         #category-buttons .cat-wine-btn:hover {
             transform: translateY(-2px) scale(1.03);
-            background: linear-gradient(135deg, #5c1b2f 0%, #7d243e 100%);
-            border-color: rgba(212, 175, 55, 0.85);
-            box-shadow: 0 6px 16px rgba(74, 21, 37, 0.4), 0 0 10px rgba(212, 175, 55, 0.3);
+            background: linear-gradient(135deg, var(--secondary-color) 0%, var(--secondary-dark) 100%);
+            border-color: var(--secondary-color);
+            box-shadow: 0 6px 16px rgba(213, 27, 35, 0.35);
             color: #fff;
         }
 
@@ -1183,7 +1183,7 @@
     <!-- HEADER HERO -->
     <header>
         <div class="hero-logo-wrap">
-            <img src="img/logox.jpg" alt="1901 - El Bodegón de River" class="hero-logo">
+            <img src="logox.jpg" alt="1901 - El Bodegón de River" class="hero-logo">
         </div>
     </header>
 
@@ -1206,7 +1206,7 @@
 
     <!-- ENLACE DIRECTO A CARTA DE VINOS -->
     <div class="wine-banner-container">
-        <button type="button" onclick="filtrarVinos()" class="wine-cta-btn" id="wineCtaBtn" title="Ir a la Carta de Vinos">
+        <a href="https://riverbodegon-del.github.io/cartavinos/" target="_blank" rel="noopener noreferrer" class="wine-cta-btn" id="wineCtaBtn" title="Ir a la Carta de Vinos">
             <div class="wine-cta-left">
                 <span class="wine-cta-icon">🍷</span>
                 <div class="wine-cta-text">
@@ -1215,7 +1215,7 @@
                 </div>
             </div>
             <span class="wine-cta-badge" id="wineBtnBadge">Cava Digital ➔</span>
-        </button>
+        </a>
     </div>
 
     <!-- BOTONES DE CATEGORÍAS ADAPTATIVOS -->
@@ -1280,10 +1280,10 @@
                     searchBtn: "Buscar",
                     voiceTitle: "Búsqueda por voz",
                     todosCat: "Todos",
-                    wineBtnTitle: "Carta de Vinos",
-                    wineBtnSub: "Explorá nuestra cava digital",
+                    wineBtnTitle: "Carta de Vinos y Barra",
+                    wineBtnSub: "Vinos, espumantes, cervezas y tragos",
                     wineBtnBadge: "Cava Digital ➔",
-                    catWineBtn: "🍷 Carta de Vinos ↗",
+                    catWineBtn: "🍷 Carta de Vinos y Barra ↗",
                     mozoTitle: "Sugerencias de Ron ✦",
                     mozoSub: "Aquí tienes mis sugerencias para hoy",
                     mozoFooter: "Toca afuera para cerrar el diálogo."
@@ -1294,10 +1294,10 @@
                     searchBtn: "Search",
                     voiceTitle: "Voice search",
                     todosCat: "All",
-                    wineBtnTitle: "Wine List",
-                    wineBtnSub: "Explore our digital wine cellar",
+                    wineBtnTitle: "Wine List & Bar",
+                    wineBtnSub: "Wines, sparkling, beers & cocktails",
                     wineBtnBadge: "Wine Cellar ➔",
-                    catWineBtn: "🍷 Wine List ↗",
+                    catWineBtn: "🍷 Wine List & Bar ↗",
                     mozoTitle: "Ron's Suggestions ✦",
                     mozoSub: "Here are my suggestions for today",
                     mozoFooter: "Tap outside to close."
@@ -1308,10 +1308,10 @@
                     searchBtn: "Buscar",
                     voiceTitle: "Pesquisa por voz",
                     todosCat: "Todos",
-                    wineBtnTitle: "Carta de Vinhos",
-                    wineBtnSub: "Explore nossa adega digital",
+                    wineBtnTitle: "Carta de Vinhos e Bar",
+                    wineBtnSub: "Vinhos, espumantes, cervejas e drinks",
                     wineBtnBadge: "Adega Digital ➔",
-                    catWineBtn: "🍷 Carta de Vinhos ↗",
+                    catWineBtn: "🍷 Carta de Vinhos e Bar ↗",
                     mozoTitle: "Sugestões do Ron ✦",
                     mozoSub: "Aqui estão minhas sugestões para hoje",
                     mozoFooter: "Toque fora para fechar."
@@ -1662,7 +1662,11 @@
                     >
                       ${cat}
                     </button>
-                `).join('');
+                `).join('') + `
+                    <a href="https://riverbodegon-del.github.io/cartavinos/" target="_blank" rel="noopener noreferrer" class="cat-wine-btn" title="${texts.wineBtnTitle}">
+                        ${texts.catWineBtn}
+                    </a>
+                `;
 
                 document.querySelectorAll('#category-buttons button').forEach(btn => {
                     btn.addEventListener('click', () => {
