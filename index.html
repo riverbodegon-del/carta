@@ -1138,6 +1138,64 @@
             background: rgba(255, 255, 255, 0.2);
             color: #fff;
         }
+
+        /* ================= FOOTER MENUCLICK ================= */
+        .menuclick-footer {
+            margin: 40px auto 0 auto;
+            padding: 24px 20px 32px 20px;
+            background: #111111;
+            border-top: 3px solid var(--secondary-color);
+            color: #d1d5db;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            text-align: center;
+        }
+
+        .menuclick-footer-label {
+            font-size: 12px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #9ca3af;
+            font-weight: 500;
+        }
+
+        .menuclick-footer-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 18px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.25s ease;
+        }
+
+        .menuclick-footer-link:hover {
+            background: var(--secondary-color);
+            border-color: var(--secondary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(213, 27, 35, 0.35);
+        }
+
+        .menuclick-footer-brand {
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .menuclick-footer-handle {
+            color: #d1d5db;
+            font-weight: 400;
+        }
+
+        .menuclick-footer-link:hover .menuclick-footer-handle {
+            color: #ffffff;
+        }
     </style>
 </head>
 
@@ -1183,7 +1241,7 @@
     <!-- HEADER HERO -->
     <header>
         <div class="hero-logo-wrap">
-            <img src="img/logox.jpg" alt="1901 - El Bodegón de River" class="hero-logo">
+            <img src="logox.jpg" alt="1901 - El Bodegón de River" class="hero-logo">
         </div>
     </header>
 
@@ -1223,6 +1281,20 @@
 
     <!-- LISTADO DE PLATOS OPTIMIZADO -->
     <div id="product-list"></div>
+
+    <!-- FOOTER MENUCLICK -->
+    <footer class="menuclick-footer">
+        <span class="menuclick-footer-label">Carta digital creada por</span>
+        <a href="https://www.instagram.com/menuclick99?utm_source=qr&lqvp=MW4yZm9iNTd2YzZzeQ%3D%3D" target="_blank" rel="noopener noreferrer" class="menuclick-footer-link" title="Visitar MenuClick en Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span class="menuclick-footer-brand">MenuClick</span>
+            <span class="menuclick-footer-handle">@menuclick99</span>
+        </a>
+    </footer>
 
     <!-- BOTÓN SUBIR RÁPIDO -->
     <button id="btnUp">⬆</button>
