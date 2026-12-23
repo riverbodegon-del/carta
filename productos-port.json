@@ -264,11 +264,11 @@
     "id": "prod33"
   },
   {
-    "nome": "Flan Casero",
+    "nome": "Flan caseiro",
     "descricao": "",
     "preco": "14500",
-    "imagem": "",
-    "categoria": "Sobremesas 🍮",
+    "imagem": "img/1798018202615_flan_jpeg.jpeg",
+    "categoria": "Sobremesas",
     "id": "prod34"
   },
   {
