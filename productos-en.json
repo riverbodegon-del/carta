@@ -265,11 +265,11 @@
   },
   {
     "id": "prod34",
-    "name": "Flan Casero",
+    "name": "Homemade Pudding",
     "description": "",
     "price": "14500",
-    "image": "",
-    "category": "Postres 🍮"
+    "image": "img/1798018202615_flan_jpeg.jpeg",
+    "category": "Desserts"
   },
   {
     "id": "prod35",
